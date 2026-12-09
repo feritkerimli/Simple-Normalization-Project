@@ -7,13 +7,13 @@ data and queries.
 
 ## Author
 
-- **Name:** <Farid Karimli>
-- **Group ID:** <M666tr7>
+- **Name:** Farid Karimli
+- **Group ID:** M666tr7
 - **Subject:** Data engineering with Python
 
 ## DBMS
 
-<PostgreSQL 19>
+PostgreSQL 19
 
 ## Repository structure
 
@@ -36,12 +36,13 @@ Run the files **in this order**:
 
 ### PostgreSQL
 
-```bash(Not necessary you can also use tools like pgAdmin or DBeaver)
+```bash
 createdb course_registration
 psql -d course_registration -f schema.sql
 psql -d course_registration -f data.sql
 psql -d course_registration -f queries.sql
 ```
+(Not necessary you can also use tools like pgAdmin or DBeaver)
 
 ## Note
 
