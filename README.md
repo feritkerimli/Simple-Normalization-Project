@@ -21,7 +21,8 @@ PostgreSQL 19
 |---|---|
 | `README.md` | Project information |
 | `normalization.pdf` | Part 1 – anomalies, 1NF, 2NF, 3NF |
-| `er_diagram.png` | Part 2 – ER diagram of the final 3NF design |
+| `er_diagram.drawio.png` | Part 2 – ER diagram of the final 3NF design(.png) |
+| `er_diagram.drawio` | Part 2 – ER diagram of the final 3NF design(.drawio) |
 | `schema.sql` | Part 3 – table creation |
 | `data.sql` | Part 4 – sample data |
 | `queries.sql` | Part 5 – queries Q1–Q12 |
