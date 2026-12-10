@@ -25,6 +25,8 @@ PostgreSQL 19
 | `schema.sql` | Part 3 – table creation |
 | `data.sql` | Part 4 – sample data |
 | `queries.sql` | Part 5 – queries Q1–Q12 |
+| `normalization.sql` | Not necessary! Just a rough draft where I’ve worked through the steps for myself |
+
 
 ## How to run
 
